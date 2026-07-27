@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1 {
+            color: rgb(230, 10, 120);
+            font-size: 50px;
+            font-family: montserrat;
+            text-align: center;
+
+        }
+        .img-container img {
+            background-color: rgb(237, 148, 185);
+            padding: 5px;
+            display: block;
+            width: 500px;
+            margin: 0 auto;
+           
+
+        } 
+        .form-container {
+            background-color: rgba(235, 228, 231, 0.491);
+            border-radius: 10px;
+            height: 300px;
+            width: 500px;
+            margin: 0 auto;
+        }
+        h2 {
+            color: rgb(165, 4, 71);
+            font-size: 35px;
+            font-family: montserrat;
+            border-radius: 10px;
+            
+        }
+        p {
+            font-size: 30px;
+            font-family: montserrat;
+        }
+        label {
+            font-size: 25px;
+            font-family: montserrat;
+        }
+        body{
+            background-color: rgb(145, 191, 217);
+        }
+    </style>
+</head>
+<body> 
+    <form action="https://formspree.io/f/xjgnjlgy" method="post">
+    <h1>Semanur'u Ne Kadar Tanıyorsun?</h1>
+    <br>
+    <div class="container">
+        <div class="img-container">
+            <img src="sema.jpg" alt="sema">
+        </div>
+    </div>
+    <br>
+<div class="form-container">
+    <h2>1. Soru</h2>
+    
+    <p>En sevdiğim renk hangisidir?</p>
+    <label for="kirmizi">Kırmızı</label>
+    <input type="radio" id="kirmizi" name="renk" value="kirmizi">
+    <br>
+    <label for="mavi">Mavi</label>
+    <input type="radio" id="mavi" name="renk" value="mavi">
+    <br>
+    <label for="pembe">Pembe</label>
+    <input type="radio" id="pembe" name="renk" value="pembe">
+    <br>
+    <label for="sari">Sarı</label>
+    <input type="radio" id="sari" name="renk" value="sari">
+    </div>
+<div class="form-container">
+    <h2>2. Soru</h2>
+
+    <p>En sevdiğim abur cubur nedir?</p>
+    <label for="sutdilimi" >Süt Dilimi</label>
+    <input type="radio" id="sutdilimi" name="aburcubur" value="sutdilimi">
+    <br>
+    <label for="cips" >Crax Mor</label>
+    <input type="radio" id="cips" name="aburcubur" value="cips">
+    <br>
+    <label for="pingui" >Pingui</label>
+    <input type="radio" id="pingui" name="aburcubur" value="pingui">
+    <br>
+    <label for="jelibon" >Jelibon</label>
+    <input type="radio" id="jelibon" name="aburcubur" value="jelibon">
+    <br>
+    </div>
+    <div class="form-container">
+    <h2>3. Soru</h2>
+
+    <p>En sevdiğim sıcak/soğuk içecek hangileridir?</p>
+    <label for="kahve" >Kahve/Mangolu Fusetea</label>
+    <input type="radio" id="kahve" name="icecek" value="kahve">
+    <br>
+    <label for="soda" >Çay/Berryhibiscus</label>
+    <input type="radio" id="soda" name="icecek" value="soda">
+    <br>
+    <label for="meyve-suyu" >Sıcak Çikolata/Ayran</label>
+    <input type="radio" id="meyve-suyu" name="icecek" value="meyve-suyu">
+    <br>
+    <label for="çay" >Çay/Mangolu Fusetea</label>
+    <input type="radio" id="çay" name="icecek" value="çay">
+    <br>
+</div>
+<div class="form-container">
+    <h2>4. Soru</h2>
+
+    <p>Şu sıra en sevdiğim Büyük Ev Ablukada şarkısı nedir?</p>
+    <label for="havadar" >Havadar</label>
+    <input type="radio" id="havadar" name="sarki" value="havadar">
+    <br>
+    <label for="pazartesi" >Pazartesi</label>
+    <input type="radio" id="pazartesi" name="sarki" value="pazartesi">
+    <br>
+    <label for="egye" >En Güzel Yerinde Evin</label>
+    <input type="radio" id="egye" name="sarki" value="egye">
+    <br>
+    <label for="nvny" >Ne Var Ne Yok</label>
+    <input type="radio" id="nvny" name="sarki" value="nvny">
+</div>
+
+    <h2>5. Soru</h2>
+
+    <p>Issız bir adaya düşsem yanıma ne alırdım?</p>
+    <label for="s1" >Uyku Tulumu</label>
+    <input type="radio" id="s1" name="ada" value="s1">
+    <br>
+    <label for="s2" >Bıçak</label>
+    <input type="radio" id="s2" name="ada" value="s2">
+    <br>
+    <label for="s3" >Ruj ve Rimel</label>
+    <input type="radio" id="s3" name="ada" value="s3">
+    <br>
+    <label for="s4" >Telefon ve Kulaklık</label>
+    <input type="radio" id="s4" name="ada" value="s4">
+
+    <h2>6. Soru</h2>
+
+    <p>*EN* nefret ettiğim insan tipi nedir?</p>
+    <label for="s1" >Kibirli/Ukala</label>
+    <input type="radio" id="s1" name="nefret" value="s1">
+    <br>
+    <label for="s2" >Laubali/İki Yüzlü</label>
+    <input type="radio" id="s2" name="nefret" value="s2">
+    <br>
+    <label for="s3" >Belirsiz/Bencil</label>
+    <input type="radio" id="s3" name="nefret" value="s3">
+    <br>
+    <label for="s4" >Egoist/Yalancı</label>
+    <input type="radio" id="s4" name="nefret" value="s4">
+
+    <h2>7. Soru</h2>
+
+    <p>En sevdiğim ders hangisidir?</p>
+    <label for="s1" >Analiz 2</label>
+    <input type="radio" id="s1" name="ders" value="s1">
+    <br>
+    <label for="s2" >Soyut Matematik </label>
+    <input type="radio" id="s2" name="ders" value="s2">
+    <br>
+    <label for="s3" >Lineer Cebir</label>
+    <input type="radio" id="s3" name="ders" value="s3">
+    <br>
+    <label for="s4" >Matlab</label>
+    <input type="radio" id="s4" name="ders" value="s4">
+
+    <h2>8. Soru</h2>
+
+    <p>En sevdiğim takı türü nedir?</p>
+    <label for="s1" >Kolye</label>
+    <input type="radio" id="s1" name="taki" value="s1">
+    <br>
+    <label for="s2" >Küpe</label>
+    <input type="radio" id="s2" name="taki" value="s2">
+    <br>
+    <label for="s3" >Bileklik</label>
+    <input type="radio" id="s3" name="taki" value="s3">
+    <br>
+    <label for="s4" >Yüzük</label>
+    <input type="radio" id="s4" name="taki" value="s4">
+
+    <h2>9. Soru</h2>
+    
+    <p>Yükselen burcum nedir?</p>
+    <label for="s1" >Aslan</label>
+    <input type="radio" id="s1" name="burc" value="s1">
+    <br>
+    <label for="s2" >Kova</label>
+    <input type="radio" id="s2" name="burc" value="s2">
+    <br>
+    <label for="s3">Boğa</label>
+    <input type="radio" id="s3" name="burc" value="s3">
+    <br>
+    <label for="s4">Yengeç</label>
+    <input type="radio" id="s4" name="burc" value="s4">
+
+    <h2>10. Soru</h2>
+
+    <p>En son ne araştırdım?</p>
+    <label for="s1" >Kuantum Fiziği</label>
+    <input type="radio" id="s1" name="araştırma" value="s1">
+    <br>
+    <label for="s2" >Yapay Zeka</label>
+    <input type="radio" id="s2" name="araştırma" value="s2">
+    <br>
+    <label for="s3" >Makine Öğrenmesi</label>
+    <input type="radio" id="s3" name="araştırma" value="s3">
+    <br>
+    <label for="s4" >Derin Öğrenme</label>
+    <input type="radio" id="s4" name="araştırma" value="s4">
+<button type="submit">Gönder</button>
+</body> 
+</html>
